@@ -5,6 +5,8 @@ execute:
   code-fold: true
 ---
 
+- [Leah's Research: Flock Cameras](leah/index.qmd)
+- [Julia's Research: Government Spending](wa-state-police-social-spending/index.qmd)
 
 Our research cluster is connected under the umbrella of government intervention. The decisions of local, state, and federal governments have a 
 huge impact on the lives of civilians and prisoners alike. Leah is focusing on how the government is surveilling, or in some cases choosing 
